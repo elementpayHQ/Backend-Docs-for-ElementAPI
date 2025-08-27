@@ -171,7 +171,7 @@ curl -X POST "https://sandbox.elementpay.net/api/v1/api-keys" \
   "message": "API key created successfully. Store this key securely - it will not be shown again.",
   "data": {
     "name": "My Production API Key",
-    "key": "sk_live_1234567890abcdef1234567890abcdef",
+    "key": "is_test_1234567890abcdef1234567890abcdef",
     "environment": "sandbox",
     "created_at": "2024-01-15T10:30:00Z",
     "webhook_url": "https://your-app.com/webhooks",
@@ -207,7 +207,7 @@ curl -X GET "https://sandbox.elementpay.net/api/v1/api-keys" \
     {
       "id": 456,
       "name": "My Production API Key",
-      "key_preview": "sk_live_12345678...",
+      "key_preview": "is_test_12345678...",
       "environment": "sandbox",
       "revoked": false,
       "created_at": "2024-01-15T10:30:00Z",
@@ -230,7 +230,7 @@ Now you can use your API key to make authenticated requests to the Element Pay s
 ```bash
 curl -X POST "https://sandbox.elementpay.net/api/v1/orders/create" \
   -H "Content-Type: application/json" \
-  -H "x-api-key: sk_live_1234567890abcdef1234567890abcdef" \
+  -H "x-api-key: is_test_1234567890abcdef1234567890abcdef" \
   -d '{
     "user_address": "0x1234567890123456789012345678901234567890",
     "token": "0xA0b86a33E6441b8c4C8C8C8C8C8C8C8C8C8C8C8C8",

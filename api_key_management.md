@@ -23,7 +23,7 @@ Use the `x-api-key` header for most API requests:
 ```bash
 curl -X POST "https://sandbox.elementpay.net/api/v1/orders/create" \
   -H "Content-Type: application/json" \
-  -H "x-api-key: sk_live_1234567890abcdef1234567890abcdef" \
+  -H "x-api-key: is_test_1234567890abcdef1234567890abcdef" \
   -d '{...}'
 ```
 
@@ -83,7 +83,7 @@ curl -X POST "https://sandbox.elementpay.net/api/v1/api-keys" \
   "message": "API key created successfully. Store this key securely - it will not be shown again.",
   "data": {
     "name": "Production Key with Webhooks",
-    "key": "sk_live_1234567890abcdef1234567890abcdef",
+    "key": "is_test_1234567890abcdef1234567890abcdef",
     "environment": "sandbox",
     "created_at": "2024-01-15T10:30:00Z",
     "webhook_url": "https://your-app.com/webhooks/elementpay",
@@ -115,7 +115,7 @@ curl -X GET "https://sandbox.elementpay.net/api/v1/api-keys" \
     {
       "id": 123,
       "name": "Production Key",
-      "key_preview": "sk_live_12345678...",
+      "key_preview": "is_test_12345678...",
       "environment": "sandbox",
       "revoked": false,
       "created_at": "2024-01-15T10:30:00Z",
@@ -126,7 +126,7 @@ curl -X GET "https://sandbox.elementpay.net/api/v1/api-keys" \
     {
       "id": 124,
       "name": "Test Key",
-      "key_preview": "sk_live_87654321...",
+      "key_preview": "is_test_87654321...",
       "environment": "sandbox",
       "revoked": false,
       "created_at": "2024-01-15T12:00:00Z",
@@ -263,10 +263,10 @@ For live environment access:
 
 ```bash
 # Good - Environment variables
-export ELEMENTPAY_API_KEY="sk_live_1234567890abcdef1234567890abcdef"
+export ELEMENTPAY_API_KEY="is_test_1234567890abcdef1234567890abcdef"
 
 # Bad - Hardcoded in code
-API_KEY = "sk_live_1234567890abcdef1234567890abcdef"
+API_KEY = "is_test_1234567890abcdef1234567890abcdef"
 ```
 
 ### 2. Key Rotation
